@@ -105,7 +105,7 @@ is-hidden">
           </div>
 
        <div class="pose-guide__label" id="pose-guide-message">
-  <span>Turn your head slightly and .
+  <span>Turn your head slightly and align your earlobe with the guide.
    After taking a photo, you can try different earrings without retaking it.
    </span>
 
